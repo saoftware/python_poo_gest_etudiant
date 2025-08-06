@@ -1,8 +1,6 @@
 from tkinter import *
 from tkinter import ttk, messagebox
 import os, subprocess
-import openpyxl
-from openpyxl.styles import Font
 
 from personne import Personne
 

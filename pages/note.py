@@ -2,8 +2,6 @@ import os
 import subprocess
 from tkinter import *
 from tkinter import ttk, messagebox
-import openpyxl
-from openpyxl.styles import Font
 
 # Simulation des données locales
 notes = []
