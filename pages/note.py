@@ -25,7 +25,7 @@ class Note:
         self.root.resizable(False, False)
 
         form_frame = Frame(self.root, bg="white", bd=2, relief=RIDGE)
-        form_frame.place(x=30, y=30, width=520, height=280)
+        form_frame.place(x=30, y=30, width=550, height=280)
 
         Label(form_frame, text="Étudiant:", bg="white", font=("Arial", 12)).grid(row=0, column=0, sticky=W, padx=10, pady=10)
         self.etudiant_cb = ttk.Combobox(form_frame, font=("Arial", 12), state="readonly")

@@ -35,16 +35,16 @@ class Departement:
 
         # === Actions ===
         form_actions = Frame(self.root, bg="white", bd=2, relief=RIDGE)
-        form_actions.place(x=110, y=230, width=210, height=50)
+        form_actions.place(x=110, y=230, width=250, height=55)
 
         Button(form_actions, text="Mettre à jour", command=self.mettre_a_jour_departement,
-               font=("Arial", 12), bg="#009688", fg="white").grid(row=0, column=0, padx=5, pady=10)
+               font=("Arial", 12), bg="#009688", fg="white").grid(row=0, column=0, padx=15, pady=10)
         Button(form_actions, text="Supprimer", command=self.supprimer_departement,
                font=("Arial", 12), bg="#f44336", fg="white").grid(row=0, column=1, padx=5, pady=10)
 
         # === Retour ===
         form_frame = Frame(self.root, bg="white", bd=2, relief=RIDGE)
-        form_frame.place(x=420, y=30, width=230, height=60)
+        form_frame.place(x=420, y=30, width=250, height=60)
         Button(form_frame, text="Retour au tableau de bord",
                command=self.retour_tableau_de_bord,
                font=("Arial", 12), bg="orange", fg="white").grid(row=0, column=2, padx=15, pady=10)

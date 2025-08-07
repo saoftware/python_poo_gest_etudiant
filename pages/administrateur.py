@@ -31,7 +31,7 @@ class Administrateur(Personne):
 
         # === Formulaires ===
         form_frame = Frame(self.root, bg="white", bd=2, relief=RIDGE)
-        form_frame.place(x=30, y=30, width=570, height=300)
+        form_frame.place(x=30, y=30, width=650, height=300)
 
         Label(form_frame, text="Nom", font=("Arial", 12), bg="white").grid(row=0, column=0, sticky=W, padx=5, pady=5)
         self.nom_entry = Entry(form_frame, font=("Arial", 12))
@@ -81,14 +81,14 @@ class Administrateur(Personne):
 
     def create_action_buttons(self):
         form_frame = Frame(self.root, bg="white", bd=2, relief=RIDGE)
-        form_frame.place(x=380, y=270, width=210, height=50)
+        form_frame.place(x=420, y=270, width=250, height=55)
         Button(form_frame, text="Mettre à jour", command=self.mettre_a_jour_utilisateur,
-               font=("Arial", 12), bg="#009688", fg="white").grid(row=1, column=0, padx=5, pady=10)
+               font=("Arial", 12), bg="#009688", fg="white").grid(row=1, column=0, padx=17, pady=10)
         Button(form_frame, text="Supprimer", command=self.supprimer_utilisateur,
                font=("Arial", 12), bg="#f44336", fg="white").grid(row=1, column=1, padx=5, pady=10)
 
         retour_frame = Frame(self.root, bg="white", bd=2, relief=RIDGE)
-        retour_frame.place(x=800, y=270, width=230, height=60)
+        retour_frame.place(x=790, y=270, width=240, height=60)
         Button(retour_frame, text="Retour au tableau de bord",
                command=self.retour_tableau_de_bord,
                font=("Arial", 12), bg="orange", fg="white").grid(row=0, column=2, padx=15, pady=10)

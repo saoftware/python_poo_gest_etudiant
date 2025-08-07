@@ -55,16 +55,16 @@ class Etudiant(Personne):
 
         # Boutons Mise à jour / Suppression
         form_frame2 = Frame(self.root, bg="white", bd=2, relief=RIDGE)
-        form_frame2.place(x=310, y=190, width=210, height=50)
+        form_frame2.place(x=270, y=190, width=250, height=55)
 
-        Button(form_frame2, text="Mettre à jour", command=self.mettre_a_jour, font=("Arial", 12), bg="#009688", fg="white").grid(row=1, column=0, padx=5, pady=10)
+        Button(form_frame2, text="Mettre à jour", command=self.mettre_a_jour, font=("Arial", 12), bg="#009688", fg="white").grid(row=1, column=0, padx=15, pady=10)
         Button(form_frame2, text="Supprimer", command=self.supprimer, font=("Arial", 12), bg="#f44336", fg="white").grid(row=1, column=1, padx=5, pady=10)
 
         # Boutons Export et Retour
         form_frame3 = Frame(self.root, bg="white", bd=2, relief=RIDGE)
-        form_frame3.place(x=815, y=195, width=230, height=60)
+        form_frame3.place(x=815, y=195, width=250, height=60)
 
-        Button(form_frame3, text="Retour au tableau de bord", command=self.retour_tableau_de_bord, font=("Arial", 12), bg="orange", fg="white").grid(row=0, column=0, padx=10, pady=10)
+        Button(form_frame3, text="Retour au tableau de bord", command=self.retour_tableau_de_bord, font=("Arial", 12), bg="orange", fg="white").grid(row=0, column=0, padx=15, pady=10)
 
         # Recherche
         form_frame4 = Frame(self.root, bg="white", bd=2, relief=RIDGE)
